@@ -1,0 +1,178 @@
+:root {
+  --ink: #1a1a1a;
+  --muted: #5a5a5a;
+  --accent: #c00000;
+  --line: #d9d9d9;
+  --bg: #f6f6f4;
+  --ok: #1a7f37;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2rem 1rem 6rem;
+}
+
+header.doc h1 {
+  font-size: 1.35rem;
+  margin: 0 0 0.25rem;
+}
+header.doc p {
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+section.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+section.card h2 {
+  font-size: 1.02rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 0.75rem 1rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.field label,
+.field .group-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.field label .req,
+.field .group-label .req {
+  color: var(--accent);
+}
+.field input,
+.field select {
+  font: inherit;
+  padding: 0.45rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fff;
+}
+.field input:focus,
+.field select:focus {
+  outline: 2px solid #8ab4f8;
+  outline-offset: 0;
+}
+.field.invalid input,
+.field.invalid select {
+  border-color: var(--accent);
+  background: #fff6f6;
+}
+.field .err {
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.c2 { grid-column: span 2; }
+.c3 { grid-column: span 3; }
+.c4 { grid-column: span 4; }
+.c6 { grid-column: span 6; }
+.c8 { grid-column: span 8; }
+.c12 { grid-column: span 12; }
+
+.radio-row,
+.check-row {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.radio-row label,
+.check-row label {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-start;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.normalized {
+  margin-top: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--ok);
+  background: #f2faf4;
+  font-size: 0.85rem;
+}
+.payment-box {
+  padding: 0.6rem 0.8rem;
+  background: #f4f6fb;
+  border-left: 3px solid #34549b;
+  font-size: 0.9rem;
+}
+
+.copybtn {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: #fafafa;
+  border-radius: 4px;
+}
+
+.actions {
+  position: sticky;
+  bottom: 0;
+  background: linear-gradient(transparent, var(--bg) 30%);
+  padding: 1rem 0;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+button.primary {
+  font: inherit;
+  font-weight: 600;
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+}
+button.primary:disabled {
+  background: #b9b9b9;
+  cursor: not-allowed;
+}
+.errors {
+  background: #fff3f3;
+  border: 1px solid #f0c0c0;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+.errors ul { margin: 0.25rem 0 0; padding-left: 1.2rem; }
+.success {
+  background: #f2faf4;
+  border: 1px solid #bfe3c8;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
